@@ -1,0 +1,32 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.showCal{
+    background-color: white;
+    width: 215px;
+    padding: 10px;
+    height: 50px;
+}
+
+.forBut{
+    display: grid;
+    grid-template-columns: repeat(4 ,minmax(50px , 1fr));
+    column-gap: 5px;
+    row-gap: 10px;
+    background: rgb(97, 97, 97);
+    padding: 10px;
+}
+
+button{
+    border-radius: 100px;
+    border: none;
+    color: rgb(5, 5, 5);
+    background-color: rgb(254, 254, 42);
+    height: 40px;
+    width: 40px;
+    cursor: pointer;
+}
